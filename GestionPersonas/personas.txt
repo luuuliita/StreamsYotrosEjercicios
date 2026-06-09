@@ -1,0 +1,10 @@
+1;Pepe;22
+2;Juan;22
+3;Eze;12
+4;Nicolas;4
+5;Ola;50
+6;Santi;22
+7;Cami;35
+8;Maria;18
+9;Lucas;16
+10;Carla;28
